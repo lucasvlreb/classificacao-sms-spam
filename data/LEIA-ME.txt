@@ -1,0 +1,7 @@
+A base SMS Spam Collection será baixada automaticamente na primeira execução:
+python -m src.train
+
+Fonte: UCI Machine Learning Repository
+https://archive.ics.uci.edu/dataset/228/sms+spam+collection
+DOI: https://doi.org/10.24432/C5CC84
+Licença indicada pela UCI: CC BY 4.0
